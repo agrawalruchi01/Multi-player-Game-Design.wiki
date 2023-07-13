@@ -62,6 +62,45 @@ Variable with implicit type
  }
 ```
 
+## Return types in kotlin
+* Unit
+* String
+* Int
+* Boolean
+* Double
+* String
+
+Default return type is Unit (same as void in c++)
+```
+fun main(): Unit {
+  println("Testing unit type which is same as void, doesn't return a value)
+}
+```
+
+## Function Parameters in Kotlin
+```
+ fun main() {
+   GetOneLineIntro("John", 5);
+ }
+
+ fun GetOneLineIntro(name: String, age: Int) {
+   println("My name is $name and my age is " + age);
+ }
+```
+
+Datatypes are not mandatory we can write GetOneLineIntro as below
+```
+fun main() {
+   GetOneLineIntro("John", 5);
+ }
+
+ fun GetOneLineIntro(name, age) {
+   println("My name is $name and my age is " + age);
+ }
+```
+
+
+
 
 
 
