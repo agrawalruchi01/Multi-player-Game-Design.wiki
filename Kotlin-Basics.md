@@ -88,16 +88,29 @@ fun main(): Unit {
  }
 ```
 
-Datatypes are not mandatory we can write GetOneLineIntro as below
+## Parameters with name
+Parameters can have names while calling and order can be anything unlike other c++
 ```
 fun main() {
-   GetOneLineIntro("John", 5);
+   GetOneLineIntro(age=5, name="Jone");
  }
 
- fun GetOneLineIntro(name, age) {
+ fun GetOneLineIntro(name: String, age: Int) {
    println("My name is $name and my age is " + age);
  }
 ```
+
+### Parameters can have default value
+```
+fun main() {
+   GetOneLineIntro(age=5);
+ }
+
+fun GetOneLineIntro(name: String="Jone", age: Int) {
+   println("My name is $name and my age is " + age);
+ }
+```
+
 
 
 
